@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DC Vault</string>
+    <string name="tagline_multiverse">200,000+ DC Multiverse Archive</string>
+    <string name="cd_hero_banner">DC Multiverse Watchtower Banner</string>
+    <string name="cd_costume_vault_banner">DC Costume Armory Banner</string>
+    <string name="cd_empty_vault">DC Blueprint Archive Illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark">Toggle save to My Vault</string>
+    <string name="cd_search">Search 200,000+ DC characters</string>
+</resources>

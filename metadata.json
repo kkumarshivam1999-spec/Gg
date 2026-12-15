@@ -1,0 +1,6 @@
+{
+  "name": "DC Vault",
+  "description": "DC Comics Multiverse Character & Costume Encyclopedia featuring 200,000+ DC Database records and iconic costume evolutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
